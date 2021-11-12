@@ -15,4 +15,4 @@ Step 1: Format the flashdisk
 ![Format usb flash disk](https://github.com/COOKIE-1816/cubebox/blob/main/res/usb_format.jpg)
 Source: https://wiki.odroid.com/odroid-h2/hardware/h2_bios_update  
 Flask disk will be fat32 and will be have default allocation size. Quick format is good enough. 
-Step 2: Apply the
+Step 2: Apply the [image](https://github.com/COOKIE-1816/cubebox/tree/main/images).  I suggest you to use [Rufus](https://rufus.ie/).
