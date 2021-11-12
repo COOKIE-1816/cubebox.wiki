@@ -9,3 +9,10 @@
 - 4GB of RAM Memory
 - x86 architecture CPU
 # Making an installation drive
+If you complete all the requirements, you can install CubeBox.  
+You need an empty USB flash disk.  
+Step 1: Format the flashdisk  
+![Format usb flash disk](https://github.com/COOKIE-1816/cubebox/blob/main/res/usb_format.jpg)
+Source: https://wiki.odroid.com/odroid-h2/hardware/h2_bios_update  
+Flask disk will be fat32 and will be have default allocation size. Quick format is good enough. 
+Step 2: Apply the
