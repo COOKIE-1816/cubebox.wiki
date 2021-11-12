@@ -8,3 +8,4 @@
 - 1TB hard drive
 - 4GB of RAM Memory
 - x86 architecture CPU
+# Making an installation drive
