@@ -21,7 +21,9 @@ You need to select target flash disk. In Boot Selection we'll be select iso imag
 Choose Master Boot Record (MBR) scheme.  
 Filesystem will be FAT32. 
 You also have to choose iso image. Then just wait until process will be completed.
-# Installation
+# Boot from installation media
 If process is finished, reboot your computer. 
 We need to boot computer from USB drive.  
 Hold ESC while you see brand logo. You will went to bios setup utility.  
+![Boot override](https://github.com/COOKIE-1816/cubebox/blob/main/res/IMG_20211113_094457.jpg)  
+Go to Save & Exit tab (using arrows) and under Boot Override, select installation media USB. 
